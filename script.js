@@ -142,16 +142,75 @@ document.addEventListener('keydown', (e) => {
 });
 
 const contactForm = document.querySelector('.contact-form');
-contactForm.addEventListener('submit', (e) => {
+const submitBtn = document.querySelector('.submit-btn');
+const btnText = document.querySelector('.btn-text');
+const btnLoading = document.querySelector('.btn-loading');
+
+contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     
-    const formData = new FormData(contactForm);
-    const data = Object.fromEntries(formData);
+    // Show loading state
+    submitBtn.disabled = true;
+    btnText.style.display = 'none';
+    btnLoading.style.display = 'flex';
     
-    console.log('Form submitted:', data);
+    try {
+        const formData = new FormData(contactForm);
+        
+        const response = await fetch('/', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams(formData).toString()
+        });
+        
+        if (response.ok) {
+            // Show success modal
+            showThankYouModal();
+            contactForm.reset();
+        } else {
+            throw new Error('Form submission failed');
+        }
+    } catch (error) {
+        console.error('Error:', error);
+        alert('There was an error sending your message. Please try again or contact me directly via email.');
+    } finally {
+        // Reset button state
+        submitBtn.disabled = false;
+        btnText.style.display = 'inline';
+        btnLoading.style.display = 'none';
+    }
+});
+
+// Thank you modal functions
+function showThankYouModal() {
+    const modal = document.getElementById('thankYouModal');
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
     
-    alert('Thank you for your message! I will get back to you soon.');
-    contactForm.reset();
+    // Auto close after 5 seconds
+    setTimeout(() => {
+        closeThankYouModal();
+    }, 5000);
+}
+
+function closeThankYouModal() {
+    const modal = document.getElementById('thankYouModal');
+    modal.classList.remove('active');
+    document.body.style.overflow = 'auto';
+}
+
+// Close modal when clicking outside
+document.getElementById('thankYouModal').addEventListener('click', (e) => {
+    if (e.target.id === 'thankYouModal') {
+        closeThankYouModal();
+    }
+});
+
+// Close modal with Escape key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && document.getElementById('thankYouModal').classList.contains('active')) {
+        closeThankYouModal();
+    }
 });
 
 const observerOptions = {
