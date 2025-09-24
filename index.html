@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography Portfolio | Capturing Moments</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="loader">
+        <div class="loader-content">
+            <div class="camera-icon">
+                <i class="fas fa-camera"></i>
+            </div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">LENS</span>
+                <span class="logo-accent">CRAFT</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-image-grid">
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80');"></div>
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80');"></div>
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=800&q=80');"></div>
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&q=80');"></div>
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Capturing</span>
+                <span class="title-line accent">Moments</span>
+                <span class="title-line">Through Lens</span>
+            </h1>
+            <p class="hero-subtitle">Professional Photography Portfolio</p>
+            <a href="#gallery" class="cta-button">
+                <span>View Gallery</span>
+                <i class="fas fa-arrow-down"></i>
+            </a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Portfolio Gallery</h2>
+                <p class="section-subtitle">A collection of my finest work</p>
+            </div>
+            
+
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="portrait">Portrait</button>
+                <button class="filter-btn" data-filter="landscape">Landscape</button>
+                <button class="filter-btn" data-filter="street">Street</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+            </div>
+
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80" alt="Portrait Photography">
+                    <div class="gallery-overlay">
+                        <h3>Urban Portrait</h3>
+                        <p>Portrait Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item wide" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Mountain Landscape">
+                    <div class="gallery-overlay">
+                        <h3>Mountain Vista</h3>
+                        <p>Landscape Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Male Portrait">
+                    <div class="gallery-overlay">
+                        <h3>Natural Light</h3>
+                        <p>Portrait Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item tall" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80" alt="Forest Nature">
+                    <div class="gallery-overlay">
+                        <h3>Forest Path</h3>
+                        <p>Nature Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&q=80" alt="Street Photography">
+                    <div class="gallery-overlay">
+                        <h3>City Life</h3>
+                        <p>Street Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1511884642898-4c92249e20b6?w=800&q=80" alt="Desert Landscape">
+                    <div class="gallery-overlay">
+                        <h3>Desert Dreams</h3>
+                        <p>Landscape Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="portrait">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&q=80" alt="Female Portrait">
+                    <div class="gallery-overlay">
+                        <h3>Golden Hour</h3>
+                        <p>Portrait Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item wide" data-category="street">
+                    <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80" alt="City Skyline">
+                    <div class="gallery-overlay">
+                        <h3>Urban Jungle</h3>
+                        <p>Street Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?w=800&q=80" alt="Waterfall">
+                    <div class="gallery-overlay">
+                        <h3>Cascade Falls</h3>
+                        <p>Nature Photography</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="public/images/me.png" alt="Photographer">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <h3 class="about-subtitle">Passionate Visual Storyteller</h3>
+                    <p>With over a decade of experience in photography, I specialize in capturing authentic moments and creating visual narratives that resonate with viewers. My work spans across various genres including portrait, landscape, street, and nature photography.</p>
+                    <p>I believe every photograph tells a story, and my mission is to freeze those fleeting moments that might otherwise go unnoticed. Through my lens, I aim to showcase the beauty in both the extraordinary and the mundane.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4>500+</h4>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>10+</h4>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>50+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's create something amazing together</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p>photographer@example.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <p>09123456789</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <h4>Location</h4>
+                        <p>Philippines</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">LENS</span>
+                    <span class="logo-accent">CRAFT</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 LensCraft. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="lightbox">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <img src="" alt="Lightbox Image" class="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
