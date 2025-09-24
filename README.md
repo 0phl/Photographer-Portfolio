@@ -2,6 +2,8 @@
 
 A modern, responsive photography portfolio website showcasing professional photography work across multiple categories including portrait, landscape, street, and nature photography.
 
+![Homepage Screenshot](public/images/home.jpg)
+
 ## Challenge Overview
 
 This project is built as a **pure frontend challenge** using only:
